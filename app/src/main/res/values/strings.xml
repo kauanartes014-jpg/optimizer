@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OPTIMIZER PRO FF</string>
+
+    <string name="nav_home">Início</string>
+    <string name="nav_optimize">Otimização</string>
+    <string name="nav_settings">Configurações</string>
+
+    <string name="subtitle">Otimização segura para jogar Free Fire</string>
+
+    <string name="monitor_title">MONITORAMENTO EM TEMPO REAL</string>
+    <string name="label_ram">Memória RAM</string>
+    <string name="label_storage">Armazenamento</string>
+    <string name="label_battery">Bateria</string>
+
+    <string name="btn_optimize">OTIMIZAR</string>
+    <string name="btn_optimizing">OTIMIZANDO…</string>
+    <string name="btn_optimize_again">OTIMIZAR NOVAMENTE</string>
+    <string name="btn_play">JOGAR FREE FIRE</string>
+
+    <string name="game_mode_title">MODO GAMER</string>
+    <string name="game_mode_card_desc">Atalhos e opções seguras para jogar melhor</string>
+
+    <string name="opt_title">OTIMIZAÇÃO</string>
+    <string name="opt_idle">PRONTO</string>
+    <string name="opt_idle_hint">Toque em OTIMIZAR para começar</string>
+    <string name="opt_done">CONCLUÍDO</string>
+    <string name="opt_results_title">O QUE FOI FEITO DE VERDADE</string>
+    <string name="opt_disclaimer">Este app libera memória e limpa o próprio cache. Ele não altera FPS, ping nem gráficos do jogo, e não promete ganho de desempenho: os números acima foram medidos neste aparelho.</string>
+
+    <string name="gm_back">‹ Voltar</string>
+    <string name="gm_optimize_and_play">OTIMIZAR E JOGAR</string>
+    <string name="gm_options_title">OPÇÕES SEGURAS</string>
+    <string name="gm_shortcuts_title">ATALHOS DO SISTEMA</string>
+    <string name="gm_tips_title">DICAS PARA JOGAR MELHOR</string>
+    <string name="gm_shortcut_dnd">Não perturbe (silenciar notificações)</string>
+    <string name="gm_shortcut_battery">Economia de bateria</string>
+    <string name="gm_shortcut_display">Tela e brilho</string>
+    <string name="gm_tips">• Ative o Não perturbe para não ser interrompido por notificações durante a partida.\n• Desative a economia de bateria: ela pode limitar o desempenho do processador.\n• Evite jogar carregando em local quente; aparelhos quentes reduzem a velocidade para se proteger.\n• Em aparelhos com pouca RAM, use gráficos mais leves nas configurações do próprio Free Fire.\n• Mantenha o armazenamento com espaço livre e o jogo atualizado.</string>
+    <string name="gm_no_root">Nenhuma função deste app exige root. Tudo usa apenas APIs oficiais do Android.</string>
+
+    <string name="set_title">CONFIGURAÇÕES</string>
+    <string name="set_section_opt">OTIMIZAÇÃO</string>
+    <string name="set_kill_bg">Encerrar apps em segundo plano</string>
+    <string name="set_clean_cache">Limpar cache do próprio app</string>
+    <string name="set_auto_launch">Abrir o Free Fire ao terminar de otimizar</string>
+    <string name="set_app_info">Informações do app no Android</string>
+    <string name="set_about_title">SOBRE</string>
+    <string name="set_about">O OPTIMIZER PRO FF usa somente recursos permitidos pelo Android sem root:\n\n• Pede ao sistema para encerrar processos em segundo plano de apps de terceiros (nunca apps do sistema, o launcher, o teclado ou o Free Fire).\n• Limpa apenas o cache do próprio OPTIMIZER PRO FF. Dados de outros apps nunca são apagados.\n• Mostra dados reais do aparelho: RAM, armazenamento, bateria e sistema.\n\nO Android pode reiniciar apps encerrados, e o ganho de memória varia de aparelho para aparelho. O app não aumenta FPS e não reduz ping.</string>
+
+    <string name="not_installed_title">Free Fire não encontrado</string>
+    <string name="not_installed_msg">O Free Fire (com.dts.freefireth) não está instalado neste aparelho. Instale o jogo pela loja de aplicativos e tente novamente.</string>
+    <string name="ok">OK</string>
+    <string name="settings_unavailable">Esta tela de configurações não está disponível neste aparelho.</string>
+</resources>

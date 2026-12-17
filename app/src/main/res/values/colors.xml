@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_black">#0A0A0C</color>
+    <color name="bg_black_red">#1C0509</color>
+    <color name="surface">#15151A</color>
+    <color name="surface_stroke">#33141A</color>
+    <color name="red">#FF1E2D</color>
+    <color name="red_dark">#B3001B</color>
+    <color name="text_primary">#F4F4F6</color>
+    <color name="text_secondary">#9A9AA6</color>
+    <color name="track">#2A2A32</color>
+    <color name="ok_green">#2ECC71</color>
+    <color name="warn_amber">#FFB020</color>
+    <color name="info_gray">#8E8E9A</color>
+</resources>
